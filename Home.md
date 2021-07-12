@@ -18,3 +18,5 @@
   - [store의 싱글톤패턴](https://github.com/jinn2u/vanillaJS/wiki/Store의-싱글톤-패턴)
   - [ComponentDidMount란?](https://github.com/jinn2u/vanillaJS/wiki/ComponentDidMount)
   - [list와 key](https://github.com/jinn2u/vanillaJS/wiki/list와-key)
+- React-Component
+
