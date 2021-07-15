@@ -18,7 +18,7 @@
   - [store의 싱글톤패턴](https://github.com/jinn2u/vanillaJS/wiki/Store의-싱글톤-패턴)
   - [ComponentDidMount란?](https://github.com/jinn2u/vanillaJS/wiki/ComponentDidMount)
   - [list와 key](https://github.com/jinn2u/vanillaJS/wiki/list와-key)
-- React-Component
+- React-Component directory
   - [바벨 기초 설정](https://github.com/jinn2u/vanillaJS/wiki/babel-기초설정)
   - [list와 key](https://github.com/jinn2u/vanillaJS/wiki/list와-key)
   - [props에 콜백함수 전달하기](https://github.com/jinn2u/vanillaJS/wiki/props에-콜백함수-전달하기)
